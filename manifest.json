@@ -1,0 +1,272 @@
+{
+  "generatedAt": "2027-01-01",
+  "totalDecks": 24,
+  "totalSlides": 3690,
+  "totalMB": 238.32,
+  "decks": {
+    "Bedah-1": {
+      "folder": "Bedah-1",
+      "pdf": "Bedah 1 Kelon Complete Batch Mei 2026.pdf",
+      "pages": 141,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 8.16,
+      "textKB": 110.9,
+      "textPages": 137,
+      "sec": 47.7
+    },
+    "Bedah-2": {
+      "folder": "Bedah-2",
+      "pdf": "Bedah 2 Kelon Complete Batch Mei 2026.pdf.pdf",
+      "pages": 120,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 8.16,
+      "textKB": 116.7,
+      "textPages": 117,
+      "sec": 37.7
+    },
+    "Endokrin": {
+      "folder": "Endokrin",
+      "pdf": "Endokrin Kelon Complete Batch Mei 2026__Jawaban.pdf",
+      "pages": 177,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 10.6,
+      "textKB": 183.8,
+      "textPages": 176,
+      "sec": 44.1
+    },
+    "Forensik": {
+      "folder": "Forensik",
+      "pdf": "Forensik Kelon Complete Batch Mei 2026 (post revisi qc 2) dr. Tenny.pdf",
+      "pages": 155,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.86,
+      "textKB": 178.4,
+      "textPages": 153,
+      "sec": 42.1
+    },
+    "GEH": {
+      "folder": "GEH",
+      "pdf": "(Com2) GEH Kelon Complete Batch Mei 2026 (post revisi qc 2).pdf",
+      "pages": 138,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.91,
+      "textKB": 184.5,
+      "textPages": 137,
+      "sec": 43.9
+    },
+    "Hematologi": {
+      "folder": "Hematologi",
+      "pdf": "CORETAN Hematologi Kelon Complete Batch Mei 2026 (post revisi qc 2).pdf",
+      "pages": 173,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 12.31,
+      "textKB": 169.3,
+      "textPages": 170,
+      "sec": 46.9
+    },
+    "IKM-SKN": {
+      "folder": "IKM-SKN",
+      "pdf": "IKM-SKN Kelon Complete Batch Mei 2026 dr. Tenny.pdf",
+      "pages": 196,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 11.82,
+      "textKB": 198.2,
+      "textPages": 194,
+      "sec": 50.3
+    },
+    "Infeksi": {
+      "folder": "Infeksi",
+      "pdf": "Infeksi Kelon Complete Batch Mei 2026 (post revisi qc 2).pdf",
+      "pages": 170,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 12.13,
+      "textKB": 201.8,
+      "textPages": 168,
+      "sec": 50.8
+    },
+    "Integumen-1": {
+      "folder": "Integumen-1",
+      "pdf": "-Coretan Tutor- Integumen 1 Kelon Complete Batch Mei 2026 (post revisi qc 2).pdf",
+      "pages": 158,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 11.34,
+      "textKB": 158.0,
+      "textPages": 155,
+      "sec": 41.3
+    },
+    "Integumen-2": {
+      "folder": "Integumen-2",
+      "pdf": "Integumen 2 Kelon Complete Batch Mei 2026 (post re_202603272039_48016.pdf",
+      "pages": 188,
+      "w": 1360,
+      "h": 716,
+      "webpMB": 10.43,
+      "textKB": 132.8,
+      "textPages": 168,
+      "sec": 80.5
+    },
+    "Kardiologi-1": {
+      "folder": "Kardiologi-1",
+      "pdf": "Kardiologi 1 Kelon Complete Batch Mei 2026 complete 2.pdf",
+      "pages": 145,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 10.02,
+      "textKB": 132.6,
+      "textPages": 138,
+      "sec": 39.7
+    },
+    "Kardiologi-2": {
+      "folder": "Kardiologi-2",
+      "pdf": "Kardiologi 2 Kelon Complete Batch Mei 2026.pdf",
+      "pages": 118,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.89,
+      "textKB": 153.4,
+      "textPages": 115,
+      "sec": 34.1
+    },
+    "Mata-1": {
+      "folder": "Mata-1",
+      "pdf": "Mata 1 Kelon Complete Batch Mei 2026.pdf",
+      "pages": 154,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.15,
+      "textKB": 129.7,
+      "textPages": 151,
+      "sec": 39.2
+    },
+    "Mata-2": {
+      "folder": "Mata-2",
+      "pdf": "Mata 2 Kelon Complete Batch Mei 2026_coretan.pdf",
+      "pages": 158,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 8.73,
+      "textKB": 0.1,
+      "textPages": 0,
+      "sec": 49.7
+    },
+    "Mata-2-2": {
+      "folder": "Mata-2-2",
+      "pdf": "Mata 2.2.pdf",
+      "pages": 41,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 2.17,
+      "textKB": 0.1,
+      "textPages": 0,
+      "sec": 13.1
+    },
+    "Muskuloskeletal": {
+      "folder": "Muskuloskeletal",
+      "pdf": "Coretan Kel.Comp 2 Muskulo - dr. Vanessa_opt.pdf",
+      "pages": 182,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 11.89,
+      "textKB": 134.9,
+      "textPages": 177,
+      "sec": 88.5
+    },
+    "Nefrologi": {
+      "folder": "Nefrologi",
+      "pdf": "Nefrologi A Kelon Complete Batch Mei 2026 (post revisi qc 2).pdf",
+      "pages": 139,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.17,
+      "textKB": 160.6,
+      "textPages": 137,
+      "sec": 39.8
+    },
+    "Neurologi-1": {
+      "folder": "Neurologi-1",
+      "pdf": "Neurologi 1 Kelon Complete Batch Mei 2026 (annotated).pdf",
+      "pages": 133,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 8.63,
+      "textKB": 133.6,
+      "textPages": 130,
+      "sec": 35.2
+    },
+    "Neurologi-2": {
+      "folder": "Neurologi-2",
+      "pdf": "Neurologi 2 Kelon Complete Batch Mei 2026  (post revisi qc 2) (1).pdf",
+      "pages": 155,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.81,
+      "textKB": 167.3,
+      "textPages": 152,
+      "sec": 39.4
+    },
+    "Obsgyn-1": {
+      "folder": "Obsgyn-1",
+      "pdf": "Obgsyn 1 Kelon Complete Batch Mei 2026 - coret fixx.pdf",
+      "pages": 156,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 10.0,
+      "textKB": 123.1,
+      "textPages": 156,
+      "sec": 38.9
+    },
+    "Obsgyn-2": {
+      "folder": "Obsgyn-2",
+      "pdf": "Obsgyn 2 Kelon Complete Batch Mei 2026.pdf",
+      "pages": 167,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 9.83,
+      "textKB": 170.5,
+      "textPages": 163,
+      "sec": 41.2
+    },
+    "Psikiatri": {
+      "folder": "Psikiatri",
+      "pdf": "-CORETAN- Psikiatri Kelon Complete Batch Mei 2026_Jawaban.pdf",
+      "pages": 218,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 12.7,
+      "textKB": 213.5,
+      "textPages": 210,
+      "sec": 44.7
+    },
+    "Pulmonologi": {
+      "folder": "Pulmonologi",
+      "pdf": "Pulmo Complete dr. Kevin Auliansyah.pdf",
+      "pages": 134,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 8.98,
+      "textKB": 146.1,
+      "textPages": 134,
+      "sec": 29.8
+    },
+    "THT": {
+      "folder": "THT",
+      "pdf": "Kamis 15.00 - THT Kelon Complete Batch Mei 2026 (post revisi qc 2).pdf",
+      "pages": 174,
+      "w": 1360,
+      "h": 765,
+      "webpMB": 12.63,
+      "textKB": 175.0,
+      "textPages": 171,
+      "sec": 35.9
+    }
+  }
+}
